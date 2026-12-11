@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0072-edit-distance](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0072-edit-distance) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/3434-maximum-frequency-after-subarray-operation) |
 ## Greedy
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0918-maximum-sum-circular-subarray) |
+## String
+|  |
+| ------- |
+| [0072-edit-distance](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0072-edit-distance) |
 <!---LeetCode Topics End-->
