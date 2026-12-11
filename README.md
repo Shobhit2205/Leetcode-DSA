@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0001-two-sum) |
+| [0045-jump-game-ii](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0045-jump-game-ii) |
 | [0217-contains-duplicate](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1512-number-of-good-pairs](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
@@ -39,12 +40,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0045-jump-game-ii) |
 | [0072-edit-distance](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0072-edit-distance) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/3434-maximum-frequency-after-subarray-operation) |
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/0045-jump-game-ii) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/Shobhit2205/Leetcode-DSA/tree/master/3434-maximum-frequency-after-subarray-operation) |
 ## Enumeration
 |  |
